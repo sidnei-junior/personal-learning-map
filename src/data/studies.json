@@ -192,6 +192,10 @@
         {
           "date": "2026-12-04",
           "text": "Aula sobre guardrails no curso.dev: o Deschamps explicou como definir linters, tanto de formatação quanto de lógica, para manter o padrão do projeto. Assim, o código gerado com ajuda da IA passa pelas mesmas regras e não foge do padrão."
+        },
+        {
+          "date": "2026-12-07",
+          "text": "Fiz outra aula no curso.dev, agora sobre quality gates locais. O Deschamps falou sobre Git hooks e como ativá-los no pre-commit, de modo que todo commit feito pela IA precise passar por essas verificações (como lint e testes) antes de ser aceito."
         }
       ],
       "course": {
