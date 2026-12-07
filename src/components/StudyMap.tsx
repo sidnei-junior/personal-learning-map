@@ -9,13 +9,19 @@ const WORLD_H = 3500
 /** Size of the square "plug" at each wire end. */
 const PLUG = 10
 
+/** Phones: start zoomed out and framed on the first track instead of the world center. */
+const SMALL_SCREEN = typeof window !== 'undefined' && window.matchMedia('(max-width: 720px)').matches
+const INITIAL_SCALE = SMALL_SCREEN ? 0.45 : 0.9
+/** World point shown at the middle of the screen on phones (first track + its first card). */
+const MOBILE_FOCUS = { x: 760, y: 420 }
+
 function Controls() {
   const { zoomIn, zoomOut, centerView } = useControls()
   return (
     <div className="map-controls">
       <button type="button" className="pixel-btn" onClick={() => zoomIn()} aria-label="Aproximar">+</button>
       <button type="button" className="pixel-btn" onClick={() => zoomOut()} aria-label="Afastar">−</button>
-      <button type="button" className="pixel-btn" onClick={() => centerView(1)} aria-label="Centralizar">⌂</button>
+      <button type="button" className="pixel-btn" onClick={() => centerView(SMALL_SCREEN ? INITIAL_SCALE : 1)} aria-label="Centralizar">⌂</button>
     </div>
   )
 }
@@ -85,11 +91,13 @@ export function StudyMap({ data, onOpen }: Props) {
 
   return (
     <TransformWrapper
-      initialScale={0.9}
-      minScale={0.3}
+      initialScale={INITIAL_SCALE}
+      minScale={0.15}
       maxScale={2.5}
       limitToBounds={false}
-      centerOnInit
+      centerOnInit={!SMALL_SCREEN}
+      initialPositionX={SMALL_SCREEN ? window.innerWidth / 2 - MOBILE_FOCUS.x * INITIAL_SCALE : undefined}
+      initialPositionY={SMALL_SCREEN ? window.innerHeight / 2 - MOBILE_FOCUS.y * INITIAL_SCALE : undefined}
       doubleClick={{ disabled: true }}
       panning={{ excluded: ['no-pan'] }}
       wheel={{ step: 0.08 }}
