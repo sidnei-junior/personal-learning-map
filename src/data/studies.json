@@ -62,6 +62,10 @@
         {
           "date": "2026-11-16",
           "text": "Hoje vi três aulas. A primeira explicou os bancos que seguem as propriedades ACID: Atomicity (atomicidade: a transação acontece por inteiro ou não acontece), Consistency (consistência: o banco sai de um estado válido para outro), Isolation (isolamento: transações simultâneas não interferem umas nas outras) e Durability (durabilidade: depois do commit, o dado não se perde). A segunda tratou dos bancos que seguem o modelo BASE: Basically Available (basicamente disponível), Soft State (estado flexível, que pode mudar mesmo sem novas escritas) e Eventual Consistency (consistência eventual: as réplicas convergem com o tempo). A terceira deu uma visão geral sobre como escolher o banco de dados ao desenhar um sistema: dá para começar com um banco SQL e depois trocar ou adicionar outros bancos conforme os requisitos ficam mais claros."
+        },
+        {
+          "date": "2026-12-03",
+          "text": "Uma aula muito interessante foi sobre o teorema CAP (do inglês Consistency, Availability and Partition tolerance). Ele diz que um sistema distribuído só consegue garantir duas destas três propriedades: consistência, disponibilidade e tolerância a partição. Na prática, como falhas de rede (partições) sempre podem acontecer, a escolha real é entre consistência e disponibilidade no momento em que a partição ocorre."
         }
       ],
       "source": {
@@ -184,6 +188,10 @@
         {
           "date": "2026-11-17",
           "text": "Hoje aprendi no curso sobre skills. Apesar de já usar no meu dia a dia, é sempre bom revisar: skills são instruções e conhecimentos úteis para contextos específicos, carregados de forma inteligente, ou seja, só entram no contexto quando são necessários. Isso evita ocupar a janela de contexto com informação que não vai ser usada."
+        },
+        {
+          "date": "2026-12-04",
+          "text": "Aula sobre guardrails no curso.dev: o Deschamps explicou como definir linters, tanto de formatação quanto de lógica, para manter o padrão do projeto. Assim, o código gerado com ajuda da IA passa pelas mesmas regras e não foge do padrão."
         }
       ],
       "course": {
@@ -196,6 +204,29 @@
       "links": [],
       "x": 1000,
       "y": 3120
+    },
+    {
+      "id": "ia-bootcamp-itau-java",
+      "trackId": "ia",
+      "title": "Bootcamp Itaú · Java com IA (DIO)",
+      "date": "2026-12-02",
+      "tags": ["curso", "bootcamp", "java", "ia", "dio"],
+      "notes": [
+        {
+          "date": "2026-12-02",
+          "text": "Comecei o bootcamp com a apresentação do curso e uma introdução à diferença entre chatbot, copiloto e agente. Está sendo interessante entender em detalhe essas diferenças e o modo de uso de cada um: o chatbot responde a perguntas em uma conversa; o copiloto auxilia o usuário dentro de uma ferramenta enquanto ele trabalha; e o agente recebe um objetivo e executa ações por conta própria, usando ferramentas, até concluí-lo."
+        }
+      ],
+      "course": {
+        "name": "Bootcamp Itaú · Java com Inteligência Artificial (DIO)",
+        "url": "https://www.dio.me/bootcamp/itau-java-com-inteligencia-artificial",
+        "closed": false,
+        "endDate": null
+      },
+      "cover": "https://hermes.dio.me/files/assets/cd581a6c-1591-4d94-ba36-eda600bd5dfd.png",
+      "links": [],
+      "x": 1000,
+      "y": 3910
     }
   ]
 }
