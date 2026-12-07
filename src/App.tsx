@@ -11,6 +11,9 @@ const data = rawData as LearningMap
 
 type View = 'map' | 'feed'
 const VIEW_KEY = 'plm:view'
+/** Touch screens zoom with a pinch, not the mouse wheel. */
+const TOUCH = typeof window !== 'undefined' && window.matchMedia('(pointer: coarse)').matches
+const MAP_HINT = TOUCH ? 'arraste para mover · pinça para zoom' : 'arraste para mover · role para zoom'
 
 function loadView(): View {
   try {
@@ -62,7 +65,7 @@ export default function App() {
               </button>
             </div>
             <span className="topbar__hint">
-              {view === 'map' ? 'arraste para mover · role para zoom' : 'o que rolou em cada dia'}
+              {view === 'map' ? MAP_HINT : 'o que rolou em cada dia'}
             </span>
           </header>
           {view === 'map' ? (

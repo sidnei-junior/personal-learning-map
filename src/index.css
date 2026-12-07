@@ -731,3 +731,99 @@ a.pixel-btn {
 .topbar--feed {
   background: linear-gradient(var(--bg) 70%, transparent);
 }
+
+/* ---------- phones / narrow screens ---------- */
+@media (max-width: 720px) {
+  body {
+    font-size: 18px;
+  }
+
+  /* topbar: brand + switch on one line, hint on the next */
+  .topbar {
+    flex-wrap: wrap;
+    gap: 8px 12px;
+    padding: 10px 12px;
+  }
+
+  .topbar__brand {
+    font-size: 9px;
+    padding: 0;
+  }
+
+  .topbar__hint {
+    order: 3;
+    width: 100%;
+    font-size: 16px;
+  }
+
+  .view-toggle {
+    gap: 8px;
+  }
+
+  .view-toggle .pixel-btn {
+    font-size: 8px;
+    padding: 8px 10px;
+  }
+
+  /* map */
+  .map-controls {
+    right: 14px;
+    bottom: 14px;
+    gap: 12px;
+  }
+
+  .tooltip {
+    width: min(300px, 80vw);
+  }
+
+  /* feed: one full-width card per line */
+  .feed {
+    padding: 96px 14px 40px;
+  }
+
+  .feed__day {
+    margin-bottom: 36px;
+  }
+
+  .feed__date {
+    flex-wrap: wrap;
+    gap: 4px 12px;
+    margin-bottom: 16px;
+  }
+
+  .feed__date time {
+    font-size: 11px;
+  }
+
+  .feed__row {
+    gap: 22px;
+  }
+
+  .card--feed {
+    width: 100%;
+  }
+
+  /* detail modal: use the whole screen */
+  .modal-backdrop {
+    padding: 8px;
+  }
+
+  .modal {
+    max-height: 94vh;
+    padding: 18px 16px;
+  }
+
+  .modal h2 {
+    font-size: 12px;
+    margin-right: 44px;
+  }
+
+  .modal__close {
+    top: 12px;
+    right: 12px;
+  }
+
+  .modal__notes {
+    font-size: 20px;
+  }
+}
